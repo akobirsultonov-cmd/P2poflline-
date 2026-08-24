@@ -1,4 +1,5 @@
 name: P2POfflinePro
+
 options:
   bundleIdPrefix: com.unistyle
   deploymentTarget:
@@ -8,24 +9,32 @@ targets:
   P2POfflinePro:
     type: application
     platform: iOS
+
     sources:
-      - path: P2POfflinePro
+      - path: .
+        includes:
+          - "*.swift"
+
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.unistyle.p2pofflinepro
         PRODUCT_NAME: P2POfflinePro
         SWIFT_VERSION: "5.0"
+
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: "P2P Offline Pro"
         INFOPLIST_KEY_CFBundleShortVersionString: "2.0"
         INFOPLIST_KEY_CFBundleVersion: "1"
+
         INFOPLIST_KEY_NSFaceIDUsageDescription: "Face ID используется для защиты финансовых данных."
         INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "Доступ нужен для прикрепления фото и чеков к операциям."
+
         MARKETING_VERSION: "2.0"
         CURRENT_PROJECT_VERSION: "1"
+
         TARGETED_DEVICE_FAMILY: "1"
         IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+
         CODE_SIGN_STYLE: Manual
         CODE_SIGNING_ALLOWED: NO
         CODE_SIGNING_REQUIRED: NO
-        ASSETCATALOG_COMPILER_APPICON_NAME: ""
